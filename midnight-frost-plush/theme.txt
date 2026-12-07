@@ -1,0 +1,86 @@
+# Midnight Frost Plush GRUB2 Theme
+# Target resolution: 1920x1200 (16:10)
+# Typography: Fira Code
+# Style: Frosted Glassmorphism + Cozy Plush 3D Icons
+
+# Global properties
+title-text: ""
+desktop-image: "background.png"
+desktop-image-scale-method: "crop"
+desktop-color: "#0c1322"
+message-color: "#eef5ff"
+message-bg-color: "#10192c"
+message-font: "FiraCode Regular 18"
+
+# Terminal / Command-line & Edit overlay
+terminal-font: "FiraCodeTerm Regular 18"
+terminal-box: "assets/terminal_box_*.png"
+terminal-left: "8%"
+terminal-top: "8%"
+terminal-width: "84%"
+terminal-height: "84%"
+terminal-border: "24"
+
+# Glass Card Header Title
++ label {
+  left = 390
+  top = 180
+  width = 1140
+  height = 70
+  align = "center"
+  text = "Welcome [Admin]"
+  font = "FiraCode Bold 42"
+  color = "#eef5ff"
+}
+
+# Centered Boot Menu (inside frosted glass card)
++ boot_menu {
+  left = 428
+  top = 302
+  width = 1064
+  height = 550
+  item_font = "FiraCode Regular 20"
+  item_color = "#b8cce8"
+  selected_item_color = "#ffffff"
+  icon_width = 104
+  icon_height = 104
+  item_icon_space = 24
+  item_height = 122
+  item_padding = 8
+  item_spacing = 18
+  selected_item_pixmap_style = "assets/select_*.png"
+  scrollbar = true
+  scrollbar_width = 10
+  scrollbar_thumb = "assets/scrollbar_thumb_*.png"
+  scrollbar_frame = "assets/scrollbar_frame_*.png"
+}
+
+# Countdown Progress Bar
++ progress_bar {
+  id = "__timeout__"
+  left = 480
+  top = 898
+  width = 960
+  height = 40
+  show_text = true
+  font = "FiraCode Regular 18"
+  text = "@TIMEOUT_NOTIFICATION_MIDDLE@"
+  text_color = "#eef5ff"
+  fg_color = "#4b91eb"
+  bg_color = "#0d1628"
+  border_color = "#5a7aa4"
+  bar_style = "assets/progress_bar_*.png"
+  highlight_style = "assets/progress_highlight_*.png"
+}
+
+# Bottom Key Hints
++ label {
+  left = 0
+  top = 1118
+  width = 1920
+  height = 36
+  align = "center"
+  text = "[↑/↓] Select    [Enter] Boot    [E] Edit Command    [C] GRUB Console"
+  font = "FiraCode Regular 18"
+  color = "#99b4d9"
+}
