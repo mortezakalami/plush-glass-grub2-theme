@@ -107,6 +107,10 @@ echo "Installing ${THEME_NAME} to ${THEMES_DEST}..."
 mkdir -p "${GRUB_DIR}/themes"
 rm -rf "${THEMES_DEST}"
 cp -a "${THEME_SRC}" "${THEMES_DEST}"
+chown -R root:root "${THEMES_DEST}"
+if command -v restorecon >/dev/null 2>&1; then
+  restorecon -RF "${THEMES_DEST}" >/dev/null 2>&1 || true
+fi
 
 set_grub_var "GRUB_TERMINAL_OUTPUT" '"gfxterm"'
 set_grub_var "GRUB_GFXMODE" "\"${GFXMODE}\""

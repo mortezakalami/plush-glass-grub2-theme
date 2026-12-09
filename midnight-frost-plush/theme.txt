@@ -6,20 +6,13 @@
 # Global properties
 title-text: ""
 desktop-image: "background.png"
-desktop-image-scale-method: "crop"
 desktop-color: "#0c1322"
 message-color: "#eef5ff"
-message-bg-color: "#10192c"
-message-font: "FiraCode Regular 18"
-
-# Terminal / Command-line & Edit overlay
-terminal-font: "FiraCodeTerm Regular 18"
-terminal-box: "assets/terminal_box_*.png"
-terminal-left: "8%"
-terminal-top: "8%"
-terminal-width: "84%"
-terminal-height: "84%"
-terminal-border: "24"
+terminal-left: "0"
+terminal-top: "0"
+terminal-width: "100%"
+terminal-height: "100%"
+terminal-border: "0"
 
 # Glass Card Header Title
 + label {
@@ -29,7 +22,7 @@ terminal-border: "24"
   height = 70
   align = "center"
   text = "Welcome [Admin]"
-  font = "FiraCode Bold 42"
+  font = "FiraCodeTitle Regular 44"
   color = "#eef5ff"
 }
 
@@ -39,7 +32,7 @@ terminal-border: "24"
   top = 302
   width = 1064
   height = 550
-  item_font = "FiraCode Regular 20"
+  item_font = "FiraCodeItem Regular 22"
   item_color = "#b8cce8"
   selected_item_color = "#ffffff"
   icon_width = 104
@@ -63,7 +56,7 @@ terminal-border: "24"
   width = 960
   height = 40
   show_text = true
-  font = "FiraCode Regular 18"
+  font = "FiraCodeSmall Regular 18"
   text = "@TIMEOUT_NOTIFICATION_MIDDLE@"
   text_color = "#eef5ff"
   fg_color = "#4b91eb"
@@ -76,11 +69,11 @@ terminal-border: "24"
 # Bottom Key Hints
 + label {
   left = 0
-  top = 1118
+  top = 100%-64
   width = 1920
   height = 36
   align = "center"
-  text = "[↑/↓] Select    [Enter] Boot    [E] Edit Command    [C] GRUB Console"
-  font = "FiraCode Regular 18"
+  text = "[Up/Down] Select    [Enter] Boot    [E] Edit Command    [C] GRUB Console"
+  font = "FiraCodeSmall Regular 18"
   color = "#99b4d9"
 }
